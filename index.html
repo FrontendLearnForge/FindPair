@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>"FindPair"</title>
+	<link rel="stylesheet" href="index.css">
+</head>
+<body>
+	<button id="start"><h2>Начать игру</h2></button>
+	<div id="difficulty-container">
+        <span id="difficulty-label">Сложность:</span>
+        <div class="dropdown">
+            <button class="dropbtn" id="difficulty-btn">Легкая
+            </button>
+            <div class="dropdown-content" id="difficulty-options">
+                <button class="difficulty-option" data-level="Легкая">Легкая</button>
+                <button class="difficulty-option" data-level="Средняя">Средняя</button>
+                <button class="difficulty-option" data-level="Сложная">Сложная</button>
+            </div>
+        </div>
+    </div>
+	<h1 class="tryalapoint">Попыток осталось: <span id="playerLivesCount"></span></h1>
+	<h1 class="tryalapoint">Очки: <b class="points"></b></h1></h1>
+	<table>
+		<caption><h2>Таблица рекордов</h2></caption>
+		<thead>
+		<tr> 
+		<th>Имя игрока</th> 
+		<th>Очки</th> 
+		</tr>
+		</thead>
+		<tbody></tbody>
+		</table>  
+	<section></section>
+	<script src="index.js"></script>
+</body>
+</html>
